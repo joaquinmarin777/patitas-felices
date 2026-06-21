@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="[Nombre de tu compañero]">
+    <title>Patitas Felices - Formulario de Adopción</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+    <header class="sitio-header">
+        <div class="contenedor-nav">
+            <div class="logo">🐾 Patitas Felices</div>
+            <nav class="menu-navegacion">
+                <a href="index.html" class="enlace-nav">Inicio</a>
+                <a href="adopcion.html" class="enlace-nav activo">Adoptar</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="contenedor-formulario">
+        <section class="formulario-seccion">
+            <h1>Formulario de Solicitud de Adopción</h1>
+            <p>Por favor, completá los siguientes datos de manera honesta para que podamos evaluar la postulación.</p>
+
+            <form action="#" method="POST" class="formulario-adopcion">
+                
+                <div class="grupo-campo">
+                    <label for="nombre">Nombre Completo:</label>
+                    <input type="text" id="nombre" name="nombre" required placeholder="Ej: Juan Pérez">
+                </div>
+
+                <div class="grupo-campo">
+                    <label for="email">Correo Electrónico:</label>
+                    <input type="email" id="email" name="email" required placeholder="Ej: juan@email.com">
+                </div>
+
+                <div class="grupo-campo">
+                    <label for="telefono">Teléfono de Contacto:</label>
+                    <input type="tel" id="telefono" name="telefono" required placeholder="Ej: 2615555555">
+                </div>
+
+                <div class="grupo-campo">
+                    <label for="mascota_interes">Mascota de interés:</label>
+                    <select id="mascota_interes" name="mascota_interes" required>
+                        <option value="" disabled selected>Seleccioná una mascota</option>
+                        <option value="milo">Milo (Perro)</option>
+                        <option value="luna">Luna (Gata)</option>
+                        <option value="otra">Cualquiera que necesite un hogar</option>
+                    </select>
+                </div>
+
+                <div class="grupo-campo">
+                    <label for="motivo">¿Por qué te gustaría adoptar esta mascota?</label>
+                    <textarea id="motivo" name="motivo" rows="5" required placeholder="Contanos un poco sobre vos y tu espacio..."></textarea>
+                </div>
+
+                <div class="grupo-campo checkbox-grupo">
+                    <input type="checkbox" id="compromiso" name="compromiso" required>
+                    <label for="compromiso">Me comprometo a darle cuidados médicos y alimento adecuado.</label>
+                </div>
+
+                <button type="submit" class="boton-primario">Enviar Solicitud</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="sitio-footer">
+        <p>&copy; 2026 Instituto Superior Manuel Belgrano - Práctica Profesionalizante I</p>
+        <p>Desarrollado por [Tu Nombre] y [Nombre de tu compañero]</p>
+    </footer>
+
+</body>
+</html>
